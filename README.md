@@ -165,7 +165,7 @@ Customer_Segmentation_Analysis.ipynb
 
 ---
 
-## 📈 Results
+##  Results
 
 ✔ Cleaned and processed retail transaction data.
 
@@ -192,7 +192,7 @@ This project helps businesses:
 
 ---
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 - Hyperparameter tuning for K-Means
 - Compare with DBSCAN and Hierarchical Clustering
@@ -231,16 +231,16 @@ If you'd like to improve this project:
 
 **Krishna Rathor**
 
-📧 Email: **krishna.rathore2256@gmail.com**
+ Email: **krishna.rathore2256@gmail.com**
 
-🔗 LinkedIn: **https://www.linkedin.com/in/krishna-rathor-5bbb122a4/**
+ LinkedIn: **https://www.linkedin.com/in/krishna-rathor-5bbb122a4/**
 
 ---
 
 ##  Support
 
-If you found this project useful, please consider giving it a ⭐ on GitHub.
+If you found this project useful, please consider giving it a on GitHub.
 It helps others discover the project and motivates further improvements.
 
 ---
-**Made with ❤️ using Python, Machine Learning, and Data Analytics**
+**Made with  using Python, Machine Learning, and Data Analytics**
